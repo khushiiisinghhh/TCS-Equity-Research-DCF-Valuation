@@ -32,4 +32,3 @@ The workbook covers five years of free cash flow to the firm, a WACC sensitivity
 
 The model uses [Screener consolidated financials](https://www.screener.in/company/TCS/consolidated/). The March 2026 equity bridge adds ₹12,908 crore of Cash & Bank and deducts ₹11,283 crore of borrowings. It excludes investments. The model estimates net reinvestment from the FY24–FY26 operating capital to sales ratio because the export lacks a separate capex figure.
 
-*The portfolio owner defined the valuation brief and cash treatment and supplied the financial data. OpenAI Codex assisted with research, modelling, verification and writing.*
